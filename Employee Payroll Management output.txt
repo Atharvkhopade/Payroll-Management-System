@@ -1,0 +1,36 @@
+--- Employee Payroll Management ---
+1. Add Employee
+2. View Employee Payroll
+3. View All Employees
+4. Exit
+Enter your choice: 1
+Enter Employee ID: 1
+Enter Name: lkj
+Enter Designation: cs
+Enter Basic Salary: 10000
+? Employee Added & Salary Calculated!
+
+--- Employee Payroll Management ---
+1. Add Employee
+2. View Employee Payroll
+3. View All Employees
+4. Exit
+Enter your choice: 2
+Enter Employee ID: 1
+ID: 1, Name: lkj, Designation: cs, Net Salary: ?11960.0
+
+--- Employee Payroll Management ---
+1. Add Employee
+2. View Employee Payroll
+3. View All Employees
+4. Exit
+Enter your choice: 3
+ID: 1, Name: lkj, Designation: cs, Net Salary: ?11960.0
+
+--- Employee Payroll Management ---
+1. Add Employee
+2. View Employee Payroll
+3. View All Employees
+4. Exit
+Enter your choice: 4
+Exiting...
